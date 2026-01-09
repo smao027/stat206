@@ -1,0 +1,29 @@
+name: UCR_STAT206_2026W
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12.8
+  - pip
+  - ipython
+  - jupyter
+  - jupyterlab
+  - notebook
+  - nb_conda_kernels
+  - anywidget
+  - numpy=1.26
+  - scipy=1.13
+  - pandas=2.2
+  - matplotlib=3.10
+  - statsmodels=0.14
+  - patsy=1.0
+  - plotly=5.24
+  - plotnine=0.14
+  - seaborn=0.13
+  - scikit-learn=1.6
+  - jupysql=0.11
+  - scikit-image=0.25
+  - pip:
+      - kaleido
+      - nycflights13
+      - palmerpenguins
